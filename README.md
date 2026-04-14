@@ -1,7 +1,7 @@
 # 🛰️ PROJECT OVERWATCH: AEGIS UPGRADE
-### Stark Industries Cyber-Security Radar & Active Defense Sentry
+### Active Defense Cyber-Security Radar & Network Sentry
 
-**Project Overwatch** is an advanced, real-time network monitoring and defense application inspired by Stark Industries' surveillance tech. It provides a visual HUD of all outbound data transmissions and features a dual-layer protection system to neutralize trackers, telemetry, and ad-delivery networks.
+**Project Overwatch** is an advanced, real-time network monitoring and defense application designed for high-visibility system protection. It provides a visual HUD of all outbound data transmissions and features a dual-layer protection system to neutralize trackers, telemetry, and ad-delivery networks.
 
 ---
 
@@ -28,7 +28,7 @@ The **Sentinel** is an autonomous process watcher designed to neutralize dedicat
 - **Holographic Global Map**: Visualizes the geographic destination of every active connection.
 - **Threat Assessment HUD**: Categorizes connections by risk level (ROUTINE, TELEMETRY, TRACKER, HARVESTER, SUSPICIOUS).
 - **Threat Archive**: Maintains a local log of intercepted data-leak attempts for later analysis.
-- **Stark HUD Aesthetics**: Premium, high-contrast dark mode with liquid-glass components and micro-animations.
+- **Premium HUD Aesthetics**: High-contrast dark mode with liquid-glass components and micro-animations.
 
 ---
 
@@ -65,4 +65,4 @@ For the **Kinetic Shield** to successfully patch system protocols and manage the
 ## ⚖️ LEGAL & ETHICAL USE
 This tool is designed for educational purposes and personal system protection. Ensure you have the rights to monitor and manage the network traffic on the host machine.
 
-**Built by Omen // Powered by Stark Industries Engineering.**
+**Built by Omen // Powered by Systems Engineering.**
