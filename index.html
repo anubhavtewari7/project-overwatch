@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OVERWATCH HUD</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/three"></script>
+    <script src="https://unpkg.com/globe.gl"></script>
+</head>
+<body>
+    <div id="app-container">
+        <header id="drag-region">
+            <h1>OVERWATCH <span class="badge">ACTIVE</span></h1>
+            <div class="header-controls">
+                <button id="toggle-rotate" class="glow-btn">ROTATION: ON</button>
+                <button id="sentinel-purge-btn" class="glow-btn sentinel-btn">SENTINEL PURGE</button>
+                <button id="shield-toggle-btn" class="glow-btn shield-btn">KINETIC SHIELD</button>
+                <button id="close-btn" class="glow-btn">X</button>
+            </div>
+        </header>
+
+        <main>
+            <div id="sidebar">
+                <div class="panel">
+                    <h2>THREAT ASSESSMENT</h2>
+                    <div id="threat-level">0</div>
+                    <p>ACTIVE CONNECTIONS</p>
+                </div>
+
+                <div class="panel tracker-intercept">
+                    <h2>SENTINEL PURGE</h2>
+                    <div id="intercept-count">0</div>
+                    <p>PROCESSES NEUTRALIZED</p>
+                </div>
+
+                <div class="panel aegis-intercept">
+                    <h2>AEGIS DEFLECTIONS</h2>
+                    <div id="deflection-count">0</div>
+                    <p>DOMAINS INTERCEPTED</p>
+                    <div id="cache-tip" style="display:none; margin-top: 10px; font-size: 10px; color: #ff2a2a; border-top: 1px solid rgba(255, 42, 42, 0.2); padding-top: 8px; font-weight: bold; letter-spacing: 0.5px;">
+                        [ STATUS: KINETIC SHIELD ACTIVE ]<br/>
+                        HARD REFRESH (CTRL+F5) TO PURGE CACHED ADS
+                    </div>
+                </div>
+                
+                <div class="panel list-panel">
+                    <div style="display:flex; justify-content: flex-start; gap: 20px; align-items: center; border-bottom: 1px solid rgba(0, 243, 255, 0.2); margin-bottom: 15px;">
+                        <h2 id="tab-active" class="nav-tab active-tab">ACTIVE</h2>
+                        <h2 id="tab-archive" class="nav-tab">ARCHIVE</h2>
+                    </div>
+                    <ul id="traffic-list">
+                        <!-- Items injected here -->
+                    </ul>
+                </div>
+            </div>
+
+            <div id="globe-container"></div>
+        </main>
+    </div>
+
+    <script src="renderer.js"></script>
+</body>
+</html>

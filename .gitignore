@@ -1,0 +1,11 @@
+node_modules/
+.DS_Store
+*.log
+dist/
+build/
+.env
+.ipynb_checkpoints/
+__pycache__/
+*.exe
+*.pdf
+threat_archive.json

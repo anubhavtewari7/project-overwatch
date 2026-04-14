@@ -1,0 +1,19 @@
+{
+  "name": "project-overwatch",
+  "version": "1.0.0",
+  "description": "Stark Industries Cyber-Security Radar",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "keywords": [],
+  "author": "Tony Stark",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "electron": "^28.2.0"
+  },
+  "dependencies": {
+    "three": "^0.183.2"
+  }
+}
